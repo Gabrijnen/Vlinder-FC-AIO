@@ -2,7 +2,7 @@
 
 ![Status](https://img.shields.io/badge/Status-PCB%20Manufactured%20%7C%20Bring--up%20Next-blue)
 
-A compact, custom-designed 4-layer All-In-One (AIO) Flight Controller PCB built specifically for a 2S-powered RC ornithopter ("RC Vlinder"), integrating flight control, inertial sensing, receiver telemetry, and high-current servo power regulation on a single board.
+A compact, custom-designed 4-layer All-In-One (AIO) Flight Controller PCB built specifically for a 1S-powered RC ornithopter ("RC Vlinder"), integrating flight control, inertial sensing, receiver telemetry, and high-current servo power regulation on a single board.
 
 ![PCB 3D Top View](images/pcb_top_3d.png)
 
