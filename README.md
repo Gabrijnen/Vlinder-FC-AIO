@@ -33,6 +33,10 @@ A 4-layer stackup was selected over a 2-layer board to provide a continuous grou
 | **L3 (Inner 2)** | Power Distribution (`VBAT`, `5V_SERVO`, `3V3`) | Separates high-current servo power routing from sensitive digital/sensor supply rails using wide copper pours. |
 | **L4 (Bottom)** | Secondary Routing, Pads & Ground Pour | Carries low-speed control/PWM traces and solder pads while stitching remaining areas to `GND`. |
 
+| L1 — Top (`F.Cu`) | L2 — Inner GND (`In1.Cu`) | L3 — Inner Power (`In2.Cu`) | L4 — Bottom (`B.Cu`) |
+| :---: | :---: | :---: | :---: |
+| ![L1 Top](images/layer_1_top.png) | ![L2 GND](images/layer_2_gnd.png) | ![L3 Power](images/layer_3_pwr.png) | ![L4 Bottom](images/layer_4_bottom.png) |
+
 ## Design Highlights
 - **4-Layer Stackup:** Dedicated ground and power planes to minimize ground bounce from rapid flapping-wing servo current spikes and keep IMU measurements clean.
 - **Serviceability & Debugging:** Exposed test points for power rails, SWD programming, and UART telemetry.
