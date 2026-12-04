@@ -16,7 +16,7 @@ A compact, custom-designed 4-layer All-In-One (AIO) Flight Controller PCB built 
 ## Design Highlights
 - **4-Layer Stackup:** Dedicated ground and power planes to minimize ground bounce from rapid flapping-wing servo current spikes and keep RF/IMU signals clean.
 - **Serviceability & Debugging:** Exposed test points for power rails, SWD programming, and UART telemetry.
-- **Schematics & Documentation:** Full schematic available as PDF in [`docs/VlinderAIO_Schematic.pdf`](docs/VlinderAIO_Schematic.pdf).
+- **Schematics & Documentation:** Full schematic available as PDF in [`docs/VlinderAIO_Schematic.pdf`](docs/VlinderAIO_Schematic.pdf). 
 
 ## Hardware Bring-Up & Verification Plan
 - [ ] Visual inspection & short-circuit check across all power rails
